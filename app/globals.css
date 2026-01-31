@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --veltous-bg: #0a0a0b;
+  --veltous-surface: #111113;
+  --veltous-border: #1f1f23;
+  --veltous-muted: #71717a;
+  --veltous-accent: #3b82f6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--veltous-bg);
+  color: #fafafa;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
