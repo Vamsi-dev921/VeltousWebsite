@@ -31,7 +31,12 @@ export default function Home() {
           <p className="text-zinc-500 mb-8 sm:mb-10">
             What we&apos;re shipping next.
           </p>
-          <article className="rounded-lg border border-veltous-border bg-veltous-surface p-6 sm:p-8 max-w-xl hover:border-zinc-600/50 transition-colors">
+          <a
+            href="https://scorekeeper.veltous.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block rounded-lg border border-veltous-border bg-veltous-surface p-6 sm:p-8 max-w-xl hover:border-zinc-600/50 transition-colors"
+          >
             <div className="flex items-center gap-3 mb-3">
               <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-veltous-accent/10 text-veltous-accent">
                 <Smartphone className="w-5 h-5" strokeWidth={1.5} />
@@ -43,7 +48,7 @@ export default function Home() {
             <p className="text-zinc-500 text-sm sm:text-base">
               A universal scoring engine for competitive gaming. Coming to iOS.
             </p>
-          </article>
+          </a>
         </div>
       </section>
 
