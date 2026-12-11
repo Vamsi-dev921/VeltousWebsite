@@ -1,83 +1,163 @@
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
-import { Smartphone } from "lucide-react";
+import Projects from "@/components/Projects";
+import Principles from "@/components/Principles";
+import { ArrowUpRight, Mail } from "lucide-react";
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
-      <header className="fixed top-0 left-0 right-0 z-50 border-b border-veltous-border/80 bg-veltous-bg/80 backdrop-blur-md">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between">
-          <span className="font-bold text-lg sm:text-xl tracking-logo text-zinc-100 uppercase">
-            Veltous
-          </span>
+    <div className="min-h-screen flex flex-col">
+      <header className="fixed top-0 left-0 right-0 z-50 border-b border-veltous-border/80 bg-veltous-bg/85 backdrop-blur-md">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-4">
           <a
-            href="mailto:hello@veltous.com"
-            className="text-sm text-veltous-muted hover:text-veltous-accent transition-colors"
+            href="#"
+            className="inline-flex items-center gap-2.5 text-zinc-100 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent rounded-sm"
           >
-            Contact
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              className="w-4 h-4 shrink-0"
+              fill="none"
+            >
+              <path
+                d="M3 4L10 16L17 4"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="square"
+                strokeLinejoin="miter"
+              />
+              <rect x="8.5" y="3" width="3" height="3" fill="#3b82f6" />
+            </svg>
+            <span className="font-bold text-base sm:text-lg tracking-logo uppercase">
+              Veltous
+            </span>
           </a>
+
+          <nav
+            aria-label="Primary Navigation"
+            className="flex items-center gap-5 sm:gap-7 text-sm"
+          >
+            <a
+              href="#mission"
+              className="hidden md:inline text-zinc-400 hover:text-zinc-100 transition-colors"
+            >
+              Mission
+            </a>
+            <a
+              href="#projects"
+              className="text-zinc-400 hover:text-zinc-100 transition-colors"
+            >
+              Projects
+            </a>
+            <a
+              href="#principles"
+              className="hidden md:inline text-zinc-400 hover:text-zinc-100 transition-colors"
+            >
+              Principles
+            </a>
+            <a
+              href="https://chitty.veltous.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden sm:inline-flex items-center gap-1 text-zinc-300 hover:text-veltous-accent transition-colors"
+            >
+              Chitty Manager
+              <ArrowUpRight className="w-3.5 h-3.5 text-zinc-500" strokeWidth={1.75} />
+            </a>
+            <a
+              href="mailto:hello@veltous.com"
+              className="text-zinc-200 hover:text-veltous-accent transition-colors font-medium"
+            >
+              Contact
+            </a>
+          </nav>
         </div>
       </header>
 
-      <Hero />
+      <main className="flex-1">
+        <Hero />
+        <Features />
+        <Projects />
+        <Principles />
 
-      <Features />
-
-      <section className="px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-semibold text-zinc-100 mb-2">
-            Current Projects
-          </h2>
-          <p className="text-zinc-500 mb-8 sm:mb-10">
-            What we&apos;re shipping next.
-          </p>
-          <a
-            href="https://scorekeeper.veltous.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="block rounded-lg border border-veltous-border bg-veltous-surface p-6 sm:p-8 max-w-xl hover:border-zinc-600/50 transition-colors"
-          >
-            <div className="flex items-center gap-3 mb-3">
-              <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-veltous-accent/10 text-veltous-accent">
-                <Smartphone className="w-5 h-5" strokeWidth={1.5} />
-              </div>
-              <h3 className="text-lg font-semibold text-zinc-100">
-                Veltous Scorekeeper
-              </h3>
+        <section
+          aria-labelledby="contact-heading"
+          className="px-4 sm:px-6 lg:px-8 py-16 sm:py-20"
+        >
+          <div className="max-w-6xl mx-auto rounded-lg border border-veltous-border bg-veltous-surface p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">
+                04 / Inquiries
+              </p>
+              <h2
+                id="contact-heading"
+                className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-100 mb-2"
+              >
+                Build something enduring.
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-400 max-w-xl">
+                Questions about Chitty Manager, upcoming releases, or Veltous
+                engineering? Reach us directly.
+              </p>
             </div>
-            <p className="text-zinc-500 text-sm sm:text-base">
-              A universal scoring engine for competitive gaming. Coming to iOS.
-            </p>
-          </a>
-        </div>
-      </section>
+            <a
+              href="mailto:hello@veltous.com"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-surface"
+            >
+              <Mail className="w-4 h-4" strokeWidth={1.75} />
+              hello@veltous.com
+            </a>
+          </div>
+        </section>
+      </main>
 
-      <footer className="border-t border-veltous-border mt-16 sm:mt-20">
+      <footer className="border-t border-veltous-border">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
-            <p className="text-sm text-zinc-500">
-              © 2026 Veltous LLC
-            </p>
-            <div className="flex items-center gap-6">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="flex items-center gap-3">
+              <span className="font-mono text-xs uppercase tracking-widest text-zinc-300">
+                Veltous LLC
+              </span>
+              <span className="text-zinc-600">·</span>
+              <p className="text-sm text-zinc-500">© 2026 Veltous LLC</p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
               <a
-                href="https://github.com"
+                href="https://chitty.veltous.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm text-zinc-500 hover:text-veltous-accent transition-colors"
+                className="text-zinc-400 hover:text-veltous-accent transition-colors"
+              >
+                Chitty Manager
+              </a>
+              <a
+                href="https://chitty.veltous.com/calculator"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-400 hover:text-veltous-accent transition-colors"
+              >
+                Chit Calculator
+              </a>
+              <a
+                href="https://scorekeeper.veltous.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-400 hover:text-veltous-accent transition-colors"
+              >
+                Scorekeeper
+              </a>
+              <a
+                href="https://github.com/Vamsi-dev921"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-400 hover:text-veltous-accent transition-colors"
               >
                 GitHub
               </a>
               <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-zinc-500 hover:text-veltous-accent transition-colors"
-              >
-                LinkedIn
-              </a>
-              <a
                 href="mailto:hello@veltous.com"
-                className="text-sm text-zinc-500 hover:text-veltous-accent transition-colors"
+                className="text-zinc-400 hover:text-veltous-accent transition-colors"
               >
                 hello@veltous.com
               </a>
@@ -85,6 +165,6 @@ export default function Home() {
           </div>
         </div>
       </footer>
-    </main>
+    </div>
   );
 }
