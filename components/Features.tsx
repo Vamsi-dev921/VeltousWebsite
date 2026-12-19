@@ -56,7 +56,10 @@ export default function Features() {
           className="grid grid-cols-1 md:grid-cols-3 border border-veltous-border bg-veltous-surface rounded-lg overflow-hidden divide-y md:divide-y-0 md:divide-x divide-veltous-border"
         >
           {pillars.map(({ index, icon: Icon, title, description }) => (
-            <article key={title} className="p-6 sm:p-8 flex flex-col justify-between">
+            <article
+              key={title}
+              className="p-6 sm:p-8 flex flex-col justify-between transition-colors duration-150 hover:bg-zinc-900/40"
+            >
               <div>
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center justify-center w-10 h-10 rounded-md border border-veltous-border bg-veltous-bg text-veltous-accent">

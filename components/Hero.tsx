@@ -96,19 +96,25 @@ export default function Hero() {
             >
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-bg"
+                className="group inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-[background-color,transform] duration-150 motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-bg"
               >
                 Explore Projects
-                <ArrowDown className="w-4 h-4" strokeWidth={1.75} />
+                <ArrowDown
+                  className="w-4 h-4 transition-transform duration-150 motion-safe:group-hover:translate-y-0.5"
+                  strokeWidth={1.75}
+                />
               </a>
               <a
                 href="https://chitty.veltous.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-zinc-200 bg-veltous-surface border border-veltous-border hover:border-zinc-600 hover:text-white rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-bg"
+                className="group inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-zinc-200 bg-veltous-surface border border-veltous-border hover:border-zinc-600 hover:text-white rounded-md transition-[background-color,border-color,color,transform] duration-150 motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-bg"
               >
                 Launch Chitty Manager
-                <ArrowUpRight className="w-4 h-4 text-zinc-400" strokeWidth={1.75} />
+                <ArrowUpRight
+                  className="w-4 h-4 text-zinc-400 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
+                  strokeWidth={1.75}
+                />
               </a>
             </motion.div>
           </div>
@@ -156,7 +162,7 @@ export default function Hero() {
                         {entry.status}
                       </span>
                       <ArrowUpRight
-                        className="w-3.5 h-3.5 text-zinc-500 group-hover:text-zinc-200 transition-colors"
+                        className="w-3.5 h-3.5 text-zinc-500 transition-[color,transform] duration-150 group-hover:text-zinc-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
                         strokeWidth={1.75}
                       />
                     </div>
