@@ -45,7 +45,7 @@ export default function Projects() {
           className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8"
         >
           {/* Chitty Manager */}
-          <article className="flex flex-col justify-between rounded-lg border border-veltous-border bg-veltous-surface p-6 sm:p-8 hover:border-zinc-700 transition-colors">
+          <article className="flex flex-col justify-between rounded-lg border border-veltous-border bg-veltous-surface p-6 sm:p-8 hover:border-zinc-700 transition-[border-color,box-shadow,transform] duration-150 motion-safe:hover:-translate-y-0.5 motion-safe:hover:shadow-lg motion-safe:hover:shadow-black/30">
             <div>
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
                 <div className="flex items-center gap-3">
@@ -97,16 +97,19 @@ export default function Projects() {
                 href="https://chitty.veltous.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent"
+                className="group inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-[background-color,transform] duration-150 motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent"
               >
                 Open Chitty Manager
-                <ArrowUpRight className="w-4 h-4" strokeWidth={1.75} />
+                <ArrowUpRight
+                  className="w-4 h-4 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
+                  strokeWidth={1.75}
+                />
               </a>
               <a
                 href="https://chitty.veltous.com/calculator"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-zinc-200 bg-veltous-bg border border-veltous-border hover:border-zinc-600 hover:text-white rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent"
+                className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-zinc-200 bg-veltous-bg border border-veltous-border hover:border-zinc-600 hover:text-white rounded-md transition-[background-color,border-color,color,transform] duration-150 motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent"
               >
                 <Calculator className="w-4 h-4 text-zinc-400" strokeWidth={1.75} />
                 Payout Calculator
@@ -115,7 +118,7 @@ export default function Projects() {
           </article>
 
           {/* Veltous Scorekeeper */}
-          <article className="flex flex-col justify-between rounded-lg border border-veltous-border bg-veltous-surface p-6 sm:p-8 hover:border-zinc-700 transition-colors">
+          <article className="flex flex-col justify-between rounded-lg border border-veltous-border bg-veltous-surface p-6 sm:p-8 hover:border-zinc-700 transition-[border-color,box-shadow,transform] duration-150 motion-safe:hover:-translate-y-0.5 motion-safe:hover:shadow-lg motion-safe:hover:shadow-black/30">
             <div>
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
                 <div className="flex items-center gap-3">
@@ -163,10 +166,13 @@ export default function Projects() {
                 href="https://scorekeeper.veltous.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-zinc-200 bg-veltous-bg border border-veltous-border hover:border-zinc-600 hover:text-white rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent"
+                className="group inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-zinc-200 bg-veltous-bg border border-veltous-border hover:border-zinc-600 hover:text-white rounded-md transition-[background-color,border-color,color,transform] duration-150 motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent"
               >
                 Visit Scorekeeper
-                <ArrowUpRight className="w-4 h-4 text-zinc-400" strokeWidth={1.75} />
+                <ArrowUpRight
+                  className="w-4 h-4 text-zinc-400 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
+                  strokeWidth={1.75}
+                />
               </a>
             </div>
           </article>

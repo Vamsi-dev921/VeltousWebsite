@@ -2,6 +2,7 @@ import Hero from "@/components/Hero";
 import Features from "@/components/Features";
 import Projects from "@/components/Projects";
 import Principles from "@/components/Principles";
+import Reveal from "@/components/Reveal";
 import { ArrowUpRight, Mail } from "lucide-react";
 
 export default function Home() {
@@ -59,10 +60,13 @@ export default function Home() {
               href="https://chitty.veltous.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-1 text-zinc-300 hover:text-veltous-accent transition-colors"
+              className="group hidden sm:inline-flex items-center gap-1 text-zinc-300 hover:text-veltous-accent transition-colors"
             >
               Chitty Manager
-              <ArrowUpRight className="w-3.5 h-3.5 text-zinc-500" strokeWidth={1.75} />
+              <ArrowUpRight
+                className="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
+                strokeWidth={1.75}
+              />
             </a>
             <a
               href="mailto:hello@veltous.com"
@@ -84,30 +88,32 @@ export default function Home() {
           aria-labelledby="contact-heading"
           className="px-4 sm:px-6 lg:px-8 py-16 sm:py-20"
         >
-          <div className="max-w-6xl mx-auto rounded-lg border border-veltous-border bg-veltous-surface p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-            <div>
-              <p className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">
-                04 / Inquiries
-              </p>
-              <h2
-                id="contact-heading"
-                className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-100 mb-2"
+          <Reveal>
+            <div className="max-w-6xl mx-auto rounded-lg border border-veltous-border bg-veltous-surface p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+              <div>
+                <p className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">
+                  04 / Inquiries
+                </p>
+                <h2
+                  id="contact-heading"
+                  className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-100 mb-2"
+                >
+                  Build something enduring.
+                </h2>
+                <p className="text-sm sm:text-base text-zinc-400 max-w-xl">
+                  Questions about Chitty Manager, upcoming releases, or Veltous
+                  engineering? Reach us directly.
+                </p>
+              </div>
+              <a
+                href="mailto:hello@veltous.com"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-[background-color,transform] duration-150 motion-safe:active:scale-[0.98] shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-surface"
               >
-                Build something enduring.
-              </h2>
-              <p className="text-sm sm:text-base text-zinc-400 max-w-xl">
-                Questions about Chitty Manager, upcoming releases, or Veltous
-                engineering? Reach us directly.
-              </p>
+                <Mail className="w-4 h-4" strokeWidth={1.75} />
+                hello@veltous.com
+              </a>
             </div>
-            <a
-              href="mailto:hello@veltous.com"
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-surface"
-            >
-              <Mail className="w-4 h-4" strokeWidth={1.75} />
-              hello@veltous.com
-            </a>
-          </div>
+          </Reveal>
         </section>
       </main>
 
