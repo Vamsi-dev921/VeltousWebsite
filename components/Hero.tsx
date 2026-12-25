@@ -40,7 +40,16 @@ const activeProperties = [
     summary: "Public schedule modeler for pot distributions and net yields.",
   },
   {
-    code: "APP-03",
+    code: "LRN-03",
+    name: "AI Inference Engineering",
+    domain: "learn.veltous.com",
+    href: "https://learn.veltous.com/",
+    status: "GUIDE",
+    live: true,
+    summary: "Interactive 29-lesson course on LLM serving, KV cache, batching & latency.",
+  },
+  {
+    code: "APP-04",
     name: "Veltous Scorekeeper",
     domain: "scorekeeper.veltous.com",
     href: "https://scorekeeper.veltous.com/",

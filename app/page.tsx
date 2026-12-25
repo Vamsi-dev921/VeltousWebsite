@@ -69,6 +69,18 @@ export default function Home() {
               />
             </a>
             <a
+              href="https://learn.veltous.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group hidden sm:inline-flex items-center gap-1 text-zinc-300 hover:text-veltous-accent transition-colors"
+            >
+              AI Inference
+              <ArrowUpRight
+                className="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
+                strokeWidth={1.75}
+              />
+            </a>
+            <a
               href="mailto:hello@veltous.com"
               className="text-zinc-200 hover:text-veltous-accent transition-colors font-medium"
             >
@@ -98,11 +110,11 @@ export default function Home() {
                   id="contact-heading"
                   className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-100 mb-2"
                 >
-                  Build something enduring.
+                  We build tools people actually want to use.
                 </h2>
                 <p className="text-sm sm:text-base text-zinc-400 max-w-xl">
-                  Questions about Chitty Manager, upcoming releases, or Veltous
-                  engineering? Reach us directly.
+                  Not another "AI-powered workflow optimizer." Just simple, reliable software — made by humans, for humans.
+                  If you’ve ever said “this should be easier,” we’re here to fix it.
                 </p>
               </div>
               <a
@@ -144,6 +156,14 @@ export default function Home() {
                 className="text-zinc-400 hover:text-veltous-accent transition-colors"
               >
                 Chit Calculator
+              </a>
+              <a
+                href="https://learn.veltous.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-400 hover:text-veltous-accent transition-colors"
+              >
+                AI Inference
               </a>
               <a
                 href="https://scorekeeper.veltous.com/"

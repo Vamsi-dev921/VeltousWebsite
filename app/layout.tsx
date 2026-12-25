@@ -18,9 +18,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const SITE_URL = "https://veltous.com";
-const SITE_TITLE = "Veltous | Software Architecture & Systems That Last";
+const SITE_TITLE = "Veltous | Software Infrastructure, Financial Ledgers & AI Systems";
 const SITE_DESCRIPTION =
-  "Veltous LLC builds dependable software infrastructure and focused products, including Chitty Manager for transparent rotating savings and Veltous Scorekeeper for competitive play.";
+  "Veltous LLC builds reliable software infrastructure and developer education: Chitty Manager for rotating savings ledgers, AI Inference Engineering at learn.veltous.com, and Veltous Scorekeeper.";
 
 export const viewport: Viewport = {
   themeColor: "#0a0a0b",
@@ -43,6 +43,12 @@ export const metadata: Metadata = {
     "chit fund software",
     "rotating savings ledger",
     "chit payout calculator",
+    "AI Inference Engineering",
+    "LLM inference guide",
+    "KV cache",
+    "continuous batching",
+    "paged attention",
+    "learn.veltous.com",
     "Veltous Scorekeeper",
     "software architecture",
     "systems engineering",
@@ -98,6 +104,7 @@ const structuredData = {
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/android-chrome-512x512.png`,
       email: "hello@veltous.com",
+      sameAs: ["https://github.com/Vamsi-dev921"],
       description: SITE_DESCRIPTION,
     },
     {
@@ -105,11 +112,13 @@ const structuredData = {
       "@id": `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
       name: "Veltous",
+      inLanguage: "en-US",
+      description: SITE_DESCRIPTION,
       publisher: { "@id": `${SITE_URL}/#organization` },
     },
     {
       "@type": "ItemList",
-      name: "Veltous Products",
+      name: "Veltous Products & Resources",
       itemListElement: [
         {
           "@type": "ListItem",
@@ -140,6 +149,21 @@ const structuredData = {
         {
           "@type": "ListItem",
           position: 3,
+          item: {
+            "@type": "Course",
+            name: "AI Inference Engineering",
+            url: "https://learn.veltous.com/",
+            isAccessibleForFree: true,
+            educationalLevel: "Beginner to Advanced",
+            inLanguage: "en-US",
+            provider: { "@id": `${SITE_URL}/#organization` },
+            description:
+              "Interactive 29-lesson course explaining how LLMs and AI models run in production: tokens, KV cache, quantization, continuous batching, paged attention, speculative decoding, and serving metrics.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 4,
           item: {
             "@type": "SoftwareApplication",
             name: "Veltous Scorekeeper",
