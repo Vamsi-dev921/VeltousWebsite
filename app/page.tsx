@@ -1,18 +1,16 @@
 import Hero from "@/components/Hero";
-import Features from "@/components/Features";
 import Projects from "@/components/Projects";
-import Principles from "@/components/Principles";
-import Reveal from "@/components/Reveal";
-import { ArrowUpRight, Mail } from "lucide-react";
+import StudioNotes from "@/components/StudioNotes";
+import { Mail } from "lucide-react";
 
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="fixed top-0 left-0 right-0 z-50 border-b border-veltous-border/80 bg-veltous-bg/85 backdrop-blur-md">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-4">
+      <header className="fixed top-0 left-0 right-0 z-50 border-b border-paper-border bg-paper/95 backdrop-blur-sm">
+        <div className="max-w-5xl mx-auto px-5 sm:px-8 h-14 sm:h-16 flex items-center justify-between gap-4">
           <a
             href="#"
-            className="inline-flex items-center gap-2.5 text-zinc-100 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent rounded-sm"
+            className="inline-flex items-center gap-2 text-ink hover:opacity-80 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt rounded-sm"
           >
             <svg
               aria-hidden="true"
@@ -27,62 +25,48 @@ export default function Home() {
                 strokeLinecap="square"
                 strokeLinejoin="miter"
               />
-              <rect x="8.5" y="3" width="3" height="3" fill="#3b82f6" />
+              <rect x="8.5" y="3" width="3" height="3" fill="#1d4ed8" />
             </svg>
-            <span className="font-bold text-base sm:text-lg tracking-logo uppercase">
+            <span className="font-semibold text-base tracking-tight">
               Veltous
             </span>
           </a>
 
           <nav
             aria-label="Primary Navigation"
-            className="flex items-center gap-5 sm:gap-7 text-sm"
+            className="flex items-center gap-4 sm:gap-6 text-sm"
           >
             <a
-              href="#mission"
-              className="hidden md:inline text-zinc-400 hover:text-zinc-100 transition-colors"
+              href="#work"
+              className="text-ink-muted hover:text-ink transition-colors"
             >
-              Mission
+              Work
             </a>
             <a
-              href="#projects"
-              className="text-zinc-400 hover:text-zinc-100 transition-colors"
+              href="#about"
+              className="hidden sm:inline text-ink-muted hover:text-ink transition-colors"
             >
-              Projects
-            </a>
-            <a
-              href="#principles"
-              className="hidden md:inline text-zinc-400 hover:text-zinc-100 transition-colors"
-            >
-              Principles
+              How we work
             </a>
             <a
               href="https://chitty.veltous.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="group hidden sm:inline-flex items-center gap-1 text-zinc-300 hover:text-veltous-accent transition-colors"
+              className="hidden md:inline text-ink-muted hover:text-cobalt transition-colors"
             >
               Chitty Manager
-              <ArrowUpRight
-                className="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
-                strokeWidth={1.75}
-              />
             </a>
             <a
               href="https://learn.veltous.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="group hidden sm:inline-flex items-center gap-1 text-zinc-300 hover:text-veltous-accent transition-colors"
+              className="hidden md:inline text-ink-muted hover:text-cobalt transition-colors"
             >
               AI Inference
-              <ArrowUpRight
-                className="w-3.5 h-3.5 text-zinc-500 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
-                strokeWidth={1.75}
-              />
             </a>
             <a
               href="mailto:hello@veltous.com"
-              className="text-zinc-200 hover:text-veltous-accent transition-colors font-medium"
+              className="text-ink font-medium hover:text-cobalt transition-colors"
             >
               Contact
             </a>
@@ -92,102 +76,93 @@ export default function Home() {
 
       <main className="flex-1">
         <Hero />
-        <Features />
         <Projects />
-        <Principles />
+        <StudioNotes />
 
         <section
           aria-labelledby="contact-heading"
-          className="px-4 sm:px-6 lg:px-8 py-16 sm:py-20"
+          className="px-5 sm:px-8 py-16 sm:py-20"
         >
-          <Reveal>
-            <div className="max-w-6xl mx-auto rounded-lg border border-veltous-border bg-veltous-surface p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-              <div>
-                <p className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2">
-                  04 / Inquiries
-                </p>
-                <h2
-                  id="contact-heading"
-                  className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-100 mb-2"
-                >
-                  We build tools people actually want to use.
-                </h2>
-                <p className="text-sm sm:text-base text-zinc-400 max-w-xl">
-                  Not another "AI-powered workflow optimizer." Just simple, reliable software — made by humans, for humans.
-                  If you’ve ever said “this should be easier,” we’re here to fix it.
-                </p>
-              </div>
-              <a
-                href="mailto:hello@veltous.com"
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-[background-color,transform] duration-150 motion-safe:active:scale-[0.98] shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-surface"
+          <div className="max-w-5xl mx-auto rounded-lg border border-paper-border bg-paper-card p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div>
+              <h2
+                id="contact-heading"
+                className="font-serif text-2xl sm:text-3xl font-medium tracking-tight text-ink mb-2"
               >
-                <Mail className="w-4 h-4" strokeWidth={1.75} />
-                hello@veltous.com
-              </a>
+                Say hello.
+              </h2>
+              <p className="text-sm sm:text-base text-ink-muted max-w-xl leading-relaxed">
+                Questions, feedback, or bug reports go straight to a human. Reach
+                out directly if something in Chitty Manager or our AI guide can
+                work better for you.
+              </p>
             </div>
-          </Reveal>
+            <a
+              href="mailto:hello@veltous.com"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium text-white bg-cobalt hover:bg-cobalt-hover rounded-md transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt focus-visible:ring-offset-2 focus-visible:ring-offset-paper-card"
+            >
+              <Mail className="w-4 h-4" strokeWidth={1.75} />
+              hello@veltous.com
+            </a>
+          </div>
         </section>
       </main>
 
-      <footer className="border-t border-veltous-border">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-            <div className="flex items-center gap-3">
-              <span className="font-mono text-xs uppercase tracking-widest text-zinc-300">
-                Veltous LLC
-              </span>
-              <span className="text-zinc-600">·</span>
-              <p className="text-sm text-zinc-500">© 2026 Veltous LLC</p>
-            </div>
+      <footer className="border-t border-paper-border">
+        <div className="max-w-5xl mx-auto px-5 sm:px-8 py-8 sm:py-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div className="flex items-center gap-3 text-sm text-ink-soft">
+            <span className="font-medium text-ink">Veltous LLC</span>
+            <span>·</span>
+            <span>© 2026 Veltous LLC</span>
+          </div>
 
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
-              <a
-                href="https://chitty.veltous.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-zinc-400 hover:text-veltous-accent transition-colors"
-              >
-                Chitty Manager
-              </a>
-              <a
-                href="https://chitty.veltous.com/calculator"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-zinc-400 hover:text-veltous-accent transition-colors"
-              >
-                Chit Calculator
-              </a>
-              <a
-                href="https://learn.veltous.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-zinc-400 hover:text-veltous-accent transition-colors"
-              >
-                AI Inference
-              </a>
-              <a
-                href="https://scorekeeper.veltous.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-zinc-400 hover:text-veltous-accent transition-colors"
-              >
-                Scorekeeper
-              </a>
-              <a
-                href="https://github.com/Vamsi-dev921"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-zinc-400 hover:text-veltous-accent transition-colors"
-              >
-                GitHub
-              </a>
-              <a
-                href="mailto:hello@veltous.com"
-                className="text-zinc-400 hover:text-veltous-accent transition-colors"
-              >
-                hello@veltous.com
-              </a>
-            </div>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+            <a
+              href="https://chitty.veltous.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink-muted hover:text-cobalt transition-colors"
+            >
+              Chitty Manager
+            </a>
+            <a
+              href="https://chitty.veltous.com/calculator"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink-muted hover:text-cobalt transition-colors"
+            >
+              Payout Calculator
+            </a>
+            <a
+              href="https://learn.veltous.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink-muted hover:text-cobalt transition-colors"
+            >
+              AI Inference
+            </a>
+            <a
+              href="https://scorekeeper.veltous.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink-muted hover:text-cobalt transition-colors"
+            >
+              Scorekeeper
+            </a>
+            <a
+              href="https://github.com/Vamsi-dev921"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink-muted hover:text-cobalt transition-colors"
+            >
+              GitHub
+            </a>
+            <a
+              href="mailto:hello@veltous.com"
+              className="text-ink-muted hover:text-cobalt transition-colors"
+            >
+              hello@veltous.com
+            </a>
           </div>
         </div>
       </footer>

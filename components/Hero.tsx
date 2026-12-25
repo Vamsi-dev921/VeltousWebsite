@@ -1,192 +1,115 @@
-"use client";
+import { ArrowUpRight } from "lucide-react";
 
-import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
-
-const container = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { staggerChildren: 0.08, delayChildren: 0.03 },
-  },
-};
-
-const item = {
-  hidden: { opacity: 0, y: 12 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
-  },
-};
-
-const activeProperties = [
+const directory = [
   {
-    code: "SYS-01",
     name: "Chitty Manager",
-    domain: "chitty.veltous.com",
-    href: "https://chitty.veltous.com/",
-    status: "LIVE",
-    live: true,
-    summary: "Rotating savings & chit fund ledger with real-time audit passbooks.",
+    url: "https://chitty.veltous.com/",
+    host: "chitty.veltous.com",
+    note: "Shared ledger and payout tracking for rotating savings groups",
+    tag: "Live",
   },
   {
-    code: "TLS-02",
     name: "Payout Calculator",
-    domain: "chitty.veltous.com/calculator",
-    href: "https://chitty.veltous.com/calculator",
-    status: "TOOL",
-    live: true,
-    summary: "Public schedule modeler for pot distributions and net yields.",
+    url: "https://chitty.veltous.com/calculator",
+    host: "chitty.veltous.com/calculator",
+    note: "Model chit payouts, commissions, and monthly dues with no signup",
+    tag: "Free tool",
   },
   {
-    code: "LRN-03",
     name: "AI Inference Engineering",
-    domain: "learn.veltous.com",
-    href: "https://learn.veltous.com/",
-    status: "GUIDE",
-    live: true,
-    summary: "Interactive 29-lesson course on LLM serving, KV cache, batching & latency.",
+    url: "https://learn.veltous.com/",
+    host: "learn.veltous.com",
+    note: "29 interactive lessons and simulators on how LLMs run in production",
+    tag: "Live",
   },
   {
-    code: "APP-04",
     name: "Veltous Scorekeeper",
-    domain: "scorekeeper.veltous.com",
-    href: "https://scorekeeper.veltous.com/",
-    status: "iOS",
-    live: false,
-    summary: "Universal competitive scoring engine built for tabletop and match play.",
+    url: "https://scorekeeper.veltous.com/",
+    host: "scorekeeper.veltous.com",
+    note: "Clean single-hand score tracker for card, board, and tabletop games",
+    tag: "Coming to iOS",
   },
 ];
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-veltous-border pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-grid-architectural [mask-image:linear-gradient(to_bottom,black_35%,transparent_100%)]"
-      />
+    <section className="px-5 sm:px-8 pt-28 pb-16 sm:pt-36 sm:pb-24 border-b border-paper-border">
+      <div className="max-w-5xl mx-auto">
+        <div className="max-w-3xl">
+          <p className="font-mono text-xs text-ink-soft mb-5">
+            Veltous LLC · Software Studio
+          </p>
 
-      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-end"
-          variants={container}
-          initial="hidden"
-          animate="visible"
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-medium tracking-tight text-ink leading-[1.08] mb-6">
+            We build tools people actually want to use.
+          </h1>
+
+          <p className="text-lg sm:text-xl text-ink-muted leading-relaxed mb-8">
+            Simple, dependable software made by humans, for humans. If you have
+            ever used a spreadsheet or an app and thought &ldquo;this should be
+            easier,&rdquo; we probably built a fix for it.
+          </p>
+
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href="https://chitty.veltous.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-medium text-white bg-ink hover:bg-zinc-800 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt"
+            >
+              Open Chitty Manager
+              <ArrowUpRight className="w-4 h-4" strokeWidth={1.75} />
+            </a>
+            <a
+              href="https://learn.veltous.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-medium text-ink bg-paper-card border border-paper-border hover:border-ink-soft rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt"
+            >
+              Read AI Inference Guide
+              <ArrowUpRight className="w-4 h-4 text-ink-soft" strokeWidth={1.75} />
+            </a>
+            <a
+              href="#work"
+              className="text-sm font-medium text-ink-muted hover:text-ink underline underline-offset-4 decoration-paper-border hover:decoration-ink px-1 py-2 transition-colors"
+            >
+              See all projects
+            </a>
+          </div>
+        </div>
+
+        <aside
+          aria-label="What is live on Veltous"
+          className="mt-14 sm:mt-16 border-t border-paper-border pt-6"
         >
-          <div className="lg:col-span-7">
-            <motion.p
-              variants={item}
-              className="font-mono text-xs tracking-widest uppercase text-zinc-400 mb-5 flex items-center gap-2.5"
-            >
-              <span className="inline-block w-2 h-2 bg-veltous-accent" />
-              Veltous LLC · Systems &amp; Software
-            </motion.p>
-
-            <motion.h1
-              variants={item}
-              className="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight text-zinc-100 leading-[1.06] text-balance mb-6"
-            >
-              Building the Imperishable.
-            </motion.h1>
-
-            <motion.p
-              variants={item}
-              className="text-base sm:text-lg text-zinc-400 max-w-xl leading-relaxed mb-8 sm:mb-10"
-            >
-              From deterministic financial software to resilient digital
-              infrastructure. We engineer practical, verifiable systems designed
-              to outlast software cycles.
-            </motion.p>
-
-            <motion.div
-              variants={item}
-              className="flex flex-wrap items-center gap-3.5"
-            >
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+            {directory.map((item) => (
               <a
-                href="#projects"
-                className="group inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-white bg-veltous-accent hover:bg-veltous-accent-hover rounded-md transition-[background-color,transform] duration-150 motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-bg"
-              >
-                Explore Projects
-                <ArrowDown
-                  className="w-4 h-4 transition-transform duration-150 motion-safe:group-hover:translate-y-0.5"
-                  strokeWidth={1.75}
-                />
-              </a>
-              <a
-                href="https://chitty.veltous.com/"
+                key={item.name}
+                href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-zinc-200 bg-veltous-surface border border-veltous-border hover:border-zinc-600 hover:text-white rounded-md transition-[background-color,border-color,color,transform] duration-150 motion-safe:active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-veltous-accent focus-visible:ring-offset-2 focus-visible:ring-offset-veltous-bg"
+                className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt rounded-sm"
               >
-                Launch Chitty Manager
-                <ArrowUpRight
-                  className="w-4 h-4 text-zinc-400 transition-transform duration-150 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
-                  strokeWidth={1.75}
-                />
-              </a>
-            </motion.div>
-          </div>
-
-          <motion.aside
-            variants={item}
-            aria-label="Veltous Product Directory"
-            className="lg:col-span-5 border border-veltous-border bg-veltous-surface rounded-lg overflow-hidden"
-          >
-            <div className="px-4 py-3 border-b border-veltous-border flex items-center justify-between bg-zinc-950/60">
-              <span className="font-mono text-[11px] uppercase tracking-wider text-zinc-400">
-                Active Index
-              </span>
-              <span className="font-mono text-[11px] uppercase tracking-wider text-zinc-500">
-                veltous.com
-              </span>
-            </div>
-
-            <div className="divide-y divide-veltous-border">
-              {activeProperties.map((entry) => (
-                <a
-                  key={entry.code}
-                  href={entry.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group block px-4 py-4 hover:bg-zinc-900/60 transition-colors focus-visible:outline-none focus-visible:bg-zinc-900/80"
-                >
-                  <div className="flex items-center justify-between gap-3 mb-1.5">
-                    <div className="flex items-center gap-2.5 min-w-0">
-                      <span className="font-mono text-[11px] text-zinc-500 shrink-0">
-                        {entry.code}
-                      </span>
-                      <span className="text-sm font-medium text-zinc-100 group-hover:text-veltous-accent transition-colors truncate">
-                        {entry.name}
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-2 shrink-0">
-                      <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded border border-veltous-border bg-veltous-bg text-zinc-300">
-                        {entry.live && (
-                          <span
-                            aria-hidden="true"
-                            className="w-1.5 h-1.5 rounded-full bg-emerald-400"
-                          />
-                        )}
-                        {entry.status}
-                      </span>
-                      <ArrowUpRight
-                        className="w-3.5 h-3.5 text-zinc-500 transition-[color,transform] duration-150 group-hover:text-zinc-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
-                        strokeWidth={1.75}
-                      />
-                    </div>
-                  </div>
-                  <p className="text-xs text-zinc-400 leading-relaxed mb-1">
-                    {entry.summary}
-                  </p>
-                  <span className="font-mono text-[11px] text-zinc-500">
-                    {entry.domain}
+                <div className="flex items-center justify-between gap-2 mb-1.5">
+                  <span className="text-sm font-semibold text-ink group-hover:text-cobalt transition-colors">
+                    {item.name}
                   </span>
-                </a>
-              ))}
-            </div>
-          </motion.aside>
-        </motion.div>
+                  <span className="font-mono text-[11px] text-ink-soft shrink-0">
+                    {item.tag}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-[13px] text-ink-muted leading-relaxed mb-1.5">
+                  {item.note}
+                </p>
+                <span className="inline-flex items-center gap-1 font-mono text-[11px] text-ink-soft group-hover:text-ink transition-colors">
+                  {item.host}
+                  <ArrowUpRight className="w-3 h-3" strokeWidth={1.75} />
+                </span>
+              </a>
+            ))}
+          </div>
+        </aside>
       </div>
     </section>
   );
