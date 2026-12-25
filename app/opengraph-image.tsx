@@ -17,10 +17,10 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#0a0a0b",
-          color: "#fafafa",
+          backgroundColor: "#f7f5f0",
+          color: "#161614",
           padding: "72px 80px",
-          border: "1px solid #1f1f23",
+          border: "1px solid #dfdcd3",
           fontFamily: "sans-serif",
         }}
       >
@@ -36,27 +36,19 @@ export default function OpenGraphImage() {
             style={{
               display: "flex",
               alignItems: "center",
-              gap: "14px",
+              gap: "12px",
               fontSize: "22px",
               fontWeight: 700,
-              letterSpacing: "0.22em",
-              color: "#fafafa",
+              letterSpacing: "0.14em",
+              color: "#161614",
             }}
           >
-            <div
-              style={{
-                width: "14px",
-                height: "14px",
-                backgroundColor: "#3b82f6",
-              }}
-            />
             VELTOUS LLC
           </div>
           <div
             style={{
-              fontSize: "18px",
-              color: "#71717a",
-              letterSpacing: "0.08em",
+              fontSize: "19px",
+              color: "#57534e",
             }}
           >
             veltous.com
@@ -66,24 +58,25 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
           <div
             style={{
-              fontSize: "72px",
+              fontSize: "64px",
               fontWeight: 700,
-              lineHeight: 1.05,
-              letterSpacing: "-0.03em",
-              color: "#fafafa",
+              lineHeight: 1.08,
+              letterSpacing: "-0.02em",
+              color: "#161614",
+              maxWidth: "900px",
             }}
           >
-            Building the Imperishable.
+            We build tools people actually want to use.
           </div>
           <div
             style={{
-              fontSize: "28px",
+              fontSize: "27px",
               lineHeight: 1.4,
-              color: "#a1a1aa",
+              color: "#57534e",
               maxWidth: "880px",
             }}
           >
-            Software infrastructure, financial ledgers, and systems built to last.
+            Rotating savings software, an interactive AI inference guide, and mobile utilities.
           </div>
         </div>
 
@@ -91,38 +84,21 @@ export default function OpenGraphImage() {
           style={{
             display: "flex",
             alignItems: "center",
-            gap: "36px",
+            gap: "28px",
             paddingTop: "28px",
-            borderTop: "1px solid #1f1f23",
+            borderTop: "1px solid #dfdcd3",
             fontSize: "20px",
-            color: "#d4d4d8",
+            color: "#1d4ed8",
+            fontWeight: 600,
           }}
         >
-          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <div
-              style={{
-                width: "8px",
-                height: "8px",
-                borderRadius: "9999px",
-                backgroundColor: "#10b981",
-              }}
-            />
-            chitty.veltous.com
+          <div>chitty.veltous.com</div>
+          <div style={{ color: "#a8a29e" }}>·</div>
+          <div>learn.veltous.com</div>
+          <div style={{ color: "#a8a29e" }}>·</div>
+          <div style={{ color: "#57534e", fontWeight: 400 }}>
+            scorekeeper.veltous.com
           </div>
-          <div style={{ color: "#3f3f46" }}>/</div>
-          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <div
-              style={{
-                width: "8px",
-                height: "8px",
-                borderRadius: "9999px",
-                backgroundColor: "#3b82f6",
-              }}
-            />
-            learn.veltous.com
-          </div>
-          <div style={{ color: "#3f3f46" }}>/</div>
-          <div>scorekeeper.veltous.com</div>
         </div>
       </div>
     ),

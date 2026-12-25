@@ -9,31 +9,26 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        veltous: {
-          bg: "#0a0a0b",
-          surface: "#111113",
-          border: "#1f1f23",
-          muted: "#71717a",
-          accent: "#3b82f6",
-          "accent-hover": "#2563eb",
+        paper: {
+          DEFAULT: "#f7f5f0",
+          card: "#fbfaf7",
+          subtle: "#efede6",
+          border: "#dfdcd3",
+        },
+        ink: {
+          DEFAULT: "#161614",
+          muted: "#57534e",
+          soft: "#78716c",
+        },
+        cobalt: {
+          DEFAULT: "#1d4ed8",
+          hover: "#1e40af",
         },
       },
       fontFamily: {
         sans: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
         mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
-      },
-      letterSpacing: {
-        logo: "0.2em",
-        wide: "0.15em",
-      },
-      animation: {
-        "fade-in": "fadeIn 0.6s ease-out forwards",
-      },
-      keyframes: {
-        fadeIn: {
-          "0%": { opacity: "0", transform: "translateY(12px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
-        },
       },
     },
   },

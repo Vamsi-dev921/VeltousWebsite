@@ -1,13 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Inter, JetBrains_Mono } from "next/font/google";
-import MotionProvider from "@/components/MotionProvider";
+import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
+});
+
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  variable: "--font-serif",
   display: "swap",
 });
 
@@ -18,12 +23,12 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const SITE_URL = "https://veltous.com";
-const SITE_TITLE = "Veltous | Software Infrastructure, Financial Ledgers & AI Systems";
+const SITE_TITLE = "Veltous | Simple Software Built by Humans";
 const SITE_DESCRIPTION =
-  "Veltous LLC builds reliable software infrastructure and developer education: Chitty Manager for rotating savings ledgers, AI Inference Engineering at learn.veltous.com, and Veltous Scorekeeper.";
+  "Veltous LLC builds Chitty Manager for rotating savings ledgers, AI Inference Engineering at learn.veltous.com, and Veltous Scorekeeper for iOS games.";
 
 export const viewport: Viewport = {
-  themeColor: "#0a0a0b",
+  themeColor: "#f7f5f0",
   width: "device-width",
   initialScale: 1,
 };
@@ -50,8 +55,6 @@ export const metadata: Metadata = {
     "paged attention",
     "learn.veltous.com",
     "Veltous Scorekeeper",
-    "software architecture",
-    "systems engineering",
   ],
   authors: [{ name: "Veltous LLC", url: SITE_URL }],
   creator: "Veltous LLC",
@@ -118,7 +121,7 @@ const structuredData = {
     },
     {
       "@type": "ItemList",
-      name: "Veltous Products & Resources",
+      name: "Veltous Products and Guides",
       itemListElement: [
         {
           "@type": "ListItem",
@@ -130,7 +133,7 @@ const structuredData = {
             operatingSystem: "Web, iOS, Android",
             url: "https://chitty.veltous.com/",
             description:
-              "Transparent rotating savings and chit fund operating system with double-entry accounting, member passbooks, and draw schedules.",
+              "Shared rotating savings and chit fund ledger with double-entry accounting, member passbooks, and draw schedules.",
           },
         },
         {
@@ -143,7 +146,7 @@ const structuredData = {
             operatingSystem: "Web",
             url: "https://chitty.veltous.com/calculator",
             description:
-              "Interactive calculator for modeling chit fund payouts, foreman commissions, dividends, and monthly contributions.",
+              "Calculator for modeling chit fund payouts, foreman commissions, dividends, and monthly installments.",
           },
         },
         {
@@ -158,7 +161,7 @@ const structuredData = {
             inLanguage: "en-US",
             provider: { "@id": `${SITE_URL}/#organization` },
             description:
-              "Interactive 29-lesson course explaining how LLMs and AI models run in production: tokens, KV cache, quantization, continuous batching, paged attention, speculative decoding, and serving metrics.",
+              "Interactive 29-lesson guide covering how language models run in production: tokens, KV cache, quantization, continuous batching, PagedAttention, speculative decoding, and serving metrics.",
           },
         },
         {
@@ -171,7 +174,7 @@ const structuredData = {
             operatingSystem: "iOS",
             url: "https://scorekeeper.veltous.com/",
             description:
-              "Universal competitive scoring engine built for fast, configurable match tracking on iOS.",
+              "Scorekeeping utility for card, board, and casual tournament play on iOS.",
           },
         },
       ],
@@ -185,13 +188,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
-      <body className="min-h-screen antialiased font-sans bg-veltous-bg text-zinc-100">
+    <html
+      lang="en"
+      className={`${inter.variable} ${newsreader.variable} ${jetbrainsMono.variable}`}
+    >
+      <body className="min-h-screen antialiased font-sans bg-paper text-ink">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-        <MotionProvider>{children}</MotionProvider>
+        {children}
         <Analytics />
         <SpeedInsights />
       </body>

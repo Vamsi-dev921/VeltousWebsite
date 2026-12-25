@@ -3,27 +3,26 @@
 @tailwind utilities;
 
 :root {
-  --veltous-bg: #0a0a0b;
-  --veltous-surface: #111113;
-  --veltous-border: #1f1f23;
-  --veltous-muted: #71717a;
-  --veltous-accent: #3b82f6;
+  --paper-bg: #f7f5f0;
+  --paper-card: #fbfaf7;
+  --paper-border: #dfdcd3;
+  --ink: #161614;
 }
 
 html {
   scroll-behavior: smooth;
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 body {
-  background-color: var(--veltous-bg);
-  color: #fafafa;
+  background-color: var(--paper-bg);
+  color: var(--ink);
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background-color: rgba(59, 130, 246, 0.28);
-  color: #fafafa;
+  background-color: rgba(29, 78, 216, 0.14);
+  color: #161614;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -34,22 +33,7 @@ body {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
-
-  .bg-grid-architectural {
-    background-image:
-      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-    background-size: 48px 48px;
   }
 }
