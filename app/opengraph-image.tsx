@@ -110,6 +110,18 @@ export default function OpenGraphImage() {
             chitty.veltous.com
           </div>
           <div style={{ color: "#3f3f46" }}>/</div>
+          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+            <div
+              style={{
+                width: "8px",
+                height: "8px",
+                borderRadius: "9999px",
+                backgroundColor: "#3b82f6",
+              }}
+            />
+            learn.veltous.com
+          </div>
+          <div style={{ color: "#3f3f46" }}>/</div>
           <div>scorekeeper.veltous.com</div>
         </div>
       </div>
